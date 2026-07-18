@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.cdnfonts.com/css/hk-grotesk');
+
+@import "tailwindcss";
+
+@theme {
+  --color-background: #F5FFFC;
+  --color-primaryGreen: #014A34;
+  --color-secondaryGreen: #016547;
+  --color-orange: #F4631E;
+  --color-brown: #BF6640;
+  --color-darkBrown: #89462F;
+  --color-white: #FFFFFF;
+  --color-lightGray: #F0F2FD;
+  --color-card: #F7F8FF;
+
+  --font-commissioner: "Commissioner", sans-serif;
+  --font-hkGrotesk: "HK Grotesk", sans-serif;
+  --font-faktum: "Outfit", sans-serif;
+  --font-googleSans: "Outfit", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-[#014A34] font-hkGrotesk antialiased;
+    margin: 0;
+    padding: 0;
+  }
+}
